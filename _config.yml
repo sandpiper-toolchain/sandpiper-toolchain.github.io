@@ -9,11 +9,9 @@ refresh_remote_data: 'always'
 
 # Build settings
 markdown: kramdown
-theme: jekyll-theme-open-project
+theme: jekyll-theme-rop
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-sitemap
+  - jekyll-theme-rop
 
 # Exclude from processing.
 includes_dir: .

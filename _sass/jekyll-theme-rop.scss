@@ -38,8 +38,8 @@ $bigscreen-breakpoint: 800px + $gutter * 2;
 $external-links-side-margin: 16px;  // for external links
 
 
-@import "open-project-base";
-@import "open-project-header-footer";
+@import "rop-base";
+@import "rop-header-footer";
 @import "headroom";
 
 

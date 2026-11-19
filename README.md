@@ -26,7 +26,7 @@ Please make sure the website builds and looks correct, after you add content.
 
 The site is built using the [jekyll-theme-open-project](https://github.com/riboseinc/jekyll-theme-open-project) theme, generously provided by Ribose Inc.
 
-The contents of the website are distributed across the following folders and files (as well as defaults pulled from the `jekyll-theme-open-project` gem).
+The contents of the website are distributed across the following folders and files (as well as defaults pulled from the `jekyll-theme-rop` gem).
 Most information about the theme can be found at the theme homepage (https://github.com/riboseinc/jekyll-theme-open-project), but some is reproduced here for completeness.
 
 
